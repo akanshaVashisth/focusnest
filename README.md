@@ -2,6 +2,12 @@
 
 A quiet home for deep work. FocusNest combines a deadline-based Pomodoro timer, personalized sessions, an original stereo binaural audio engine, independent ambient layers, and private on-device focus history.
 
+## Try it live
+
+**[🌿 Try FocusNest — open the web app](https://focusnest-preview.carveddish16.chatgpt.site)**
+
+Free to try in your browser. No sign-up or installation required. Your focus history stays on your device.
+
 ## Run locally
 
 ```bash
